@@ -1,5 +1,12 @@
 tasks = []
 
+def remove_task(index):
+    if 0 <= index < len(tasks):
+        removed = tasks.pop(index)
+        print(f"Úkol '{removed}' odstraněn.")
+    else:
+        print("Neplatný index úkolu.")
+
 def add(task):
     tasks.append(task)
     print(f"Úkol: '{task}' přidán.")
