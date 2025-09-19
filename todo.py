@@ -48,5 +48,4 @@ def menu():
         print("Neplatná volba.")
         menu()
 
-
 menu()
